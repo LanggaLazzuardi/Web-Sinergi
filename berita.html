@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Sanggar Konversi Energi</title>
+    <title>Berita - Sinergi Sanggar Konversi Energi</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -19,22 +19,12 @@
       href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
     />
     <style>
-      html {
-        scroll-behavior: smooth;
-      }
-
       body {
         font-family: "Inter", sans-serif;
       }
 
-      .hero-img {
-        width: 100%;
-        max-height: 440px;
-        object-fit: cover;
-      }
-
       .hero-title {
-        font-size: clamp(1.75rem, 3.2vw, 2.75rem);
+        font-size: clamp(1.75rem, 3.2vw, 2.5rem);
         line-height: 1.25;
       }
     </style>
@@ -49,7 +39,7 @@
       <div class="container">
         <a
           class="navbar-brand fw-bold d-flex align-items-center gap-2"
-          href="#beranda"
+          href="index.html"
         >
           <img
             src="img/images.jpeg"
@@ -74,7 +64,7 @@
         </button>
 
         <div class="collapse navbar-collapse" id="navbarNavDropdown">
-              <ul class="navbar-nav ms-auto gap-1 gap-lg-3 mt-3 mt-lg-0">
+          <ul class="navbar-nav ms-auto gap-1 gap-lg-2 mt-3 mt-lg-0">
             <li class="nav-item">
               <a
                 class="nav-link rounded px-3 py-2"
@@ -107,7 +97,7 @@
 
             <li class="nav-item">
               <a
-                class="nav-link rounded px-3 py-2"
+                class="nav-link active rounded px-3 py-2"
                 style="
                   font-size: 13px;
                   font-weight: 600;
@@ -144,84 +134,98 @@
       </div>
     </nav>
 
-    <body>
+    <!-- Section Berita -->
+    <section class="py-5">
+      <div class="container">
+        <!-- Pencarian -->
+        <div
+          class="row align-items-end justify-content-between gy-3 mb-4 pb-2"
+        >
+          <div class="col-lg-7">
+            <span
+              class="badge rounded-pill text-primary bg-primary-subtle px-3 py-2 mb-3 fw-semibold"
+            >
+              Berita
+            </span>
+            <h1 class="fw-bold hero-title text-dark mb-2">
+              Berita dan Cerita Sinergi
+            </h1>
+            <p class="text-secondary mb-0">
+              Ikuti kabar terbaru seputar kegiatan, inovasi, pelatihan, dan
+              perjalanan Sanggar Konversi Energi dalam mengembangkan ide menjadi
+              karya yang bermanfaat.
+            </p>
+          </div>
 
-    <main>
-      <!-- Header Berita -->
-      <section class="py-5">
-        <div class="container">
-          <div class="row align-items-end gy-3">
-            <div class="col-lg-7">
+          <div class="col-lg-4">
+            <div class="input-group">
               <span
-                class="badge rounded-pill text-primary bg-primary-subtle px-3 py-2 mb-3 fw-semibold"
+                class="input-group-text bg-white border-end-0 text-secondary"
               >
-                INFORMASI &amp; CERITA SINERGI
+                <i class="bi bi-search"></i>
               </span>
-              <h1 class="page-heading fw-bold mb-3">
-                Berita dan Cerita <span class="text-primary">SINERGI.</span>
-              </h1>
-              <p class="text-secondary mb-0" style="line-height: 1.8">
-                Ikuti kabar terbaru seputar kegiatan, inovasi, pelatihan, dan
-                perjalanan Sanggar Konversi Energi dalam mengembangkan ide
-                menjadi karya yang bermanfaat.
-              </p>
-            </div>
-            <div class="col-lg-5 d-flex justify-content-lg-end">
-              <div class="input-group search-box">
-                <span class="input-group-text bg-white border-end-0">
-                  <i class="bi bi-search text-secondary"></i>
-                </span>
-                <input
-                  id="newsSearch"
-                  type="search"
-                  class="form-control border-start-0 ps-0"
-                  placeholder="Cari berita..."
-                  aria-label="Cari berita"
-                />
-              </div>
+              <input
+                type="search"
+                id="searchBerita"
+                class="form-control border-start-0 shadow-none"
+                placeholder="Cari berita atau topik..."
+                aria-label="Cari berita"
+              />
             </div>
           </div>
         </div>
-      </section>
 
-      <!-- Berita Utama -->
-      <section class="pb-5">
-        <div class="container">
-          <div class="card news-featured shadow-sm">
+        <!-- Berita Utama -->
+        <div class="mb-4 berita-item">
+          <div
+            class="card rounded-1 border border-light-subtle shadow-none overflow-hidden"
+          >
             <div class="row g-0 align-items-stretch">
-              <div class="col-lg-6">
-                <img
-                  src="img/berita-utama.jpg"
-                  class="featured-image"
-                  alt="Dokumentasi kegiatan unggulan SINERGI"
-                  onerror="this.src='https://placehold.co/900x650/e7f1ff/0d6efd?text=Foto+Kegiatan+SINERGI'"
-                />
+              <div class="col-12 col-lg-6">
+                <div
+                  class="bg-body-secondary bg-opacity-50 h-100 d-flex flex-column align-items-center justify-content-center text-secondary p-5"
+                  style="min-height: 280px"
+                >
+                  <i class="bi bi-image fs-2 mb-1"></i>
+                  <span>Gambar placeholder</span>
+                </div>
               </div>
-              <div class="col-lg-6">
-                <div class="p-4 p-md-5 h-100 d-flex flex-column justify-content-center">
-                  <span
-                    class="badge rounded-pill category-label px-3 py-2 align-self-start mb-3"
-                  >
-                    BERITA UTAMA
-                  </span>
-                  <div class="meta-text mb-3">
-                    <i class="bi bi-calendar3 me-1"></i>
-                    Artikel pilihan SINERGI
+
+              <div class="col-12 col-lg-6">
+                <div
+                  class="card-body p-4 p-lg-5 h-100 d-flex flex-column justify-content-center"
+                >
+                  <div class="d-flex align-items-center gap-3 mb-3">
+                    <span
+                      class="bg-success-subtle text-success fw-bold text-uppercase rounded-1 px-2 py-1"
+                      style="font-size: 11px; letter-spacing: 0.06em"
+                    >
+                      PRESTASI
+                    </span>
+                    <span class="text-secondary">12 Desember 2026</span>
                   </div>
-                  <h2 class="fw-bold mb-3" style="line-height: 1.35">
+
+                  <h2 class="fw-bold fs-3 text-dark mb-3" style="line-height: 1.3">
                     Dari Gagasan Menjadi Karya: Semangat Inovasi di Sanggar
                     Konversi Energi
                   </h2>
-                  <p class="text-secondary mb-4" style="font-size: 14px; line-height: 1.8">
+
+                  <p class="text-secondary mb-4" style="line-height: 1.65">
                     Mengenal proses belajar dan berkarya di SINERGI, tempat
                     pelajar mengeksplorasi ilmu konversi energi, mengembangkan
-                    prototipe, serta berkolaborasi menciptakan solusi teknologi
+                    prototype, serta berkolaborasi menciptakan solusi teknologi
                     tepat guna.
                   </p>
+
                   <div>
-                    <a href="#" class="btn btn-primary fw-semibold px-4 py-2">
-                      Baca selengkapnya
-                      <i class="bi bi-arrow-right ms-2"></i>
+                    <a
+                      href="#"
+                      class="link-primary text-decoration-none fw-medium d-inline-flex align-items-center gap-1"
+                      data-bs-toggle="modal"
+                      data-bs-target="#beritaModal1"
+                    >
+                      <span>Baca selengkapnya</span>
+                      <i class="bi bi-arrow-right"></i>
                     </a>
                   </div>
                 </div>
@@ -229,170 +233,360 @@
             </div>
           </div>
         </div>
-      </section>
 
-      <!-- Daftar Artikel -->
-      <section class="py-5" style="background-color: #f8fbff">
-        <div class="container">
-          <div
-            class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-2 mb-4"
-          >
-            <div>
-              <span
-                class="badge rounded-pill text-success bg-success-subtle px-3 py-2 mb-2 fw-semibold"
+        <!-- Subjudul Jelajahi Berita -->
+        <div class="mb-4">
+          <h2 class="fw-bold fs-4 text-dark mb-0">Jelajahi Berita</h2>
+        </div>
+
+        <!-- Pesan Jika Pencarian Tidak Ditemukan -->
+        <div
+          id="emptySearchAlert"
+          class="alert alert-light border text-center text-secondary py-4 d-none"
+        >
+          Tidak ada berita yang sesuai dengan kata kunci pencarian Anda.
+        </div>
+
+
+        <div class="row g-4">
+          <!-- Berita 2 -->
+          <div class="col-12 col-md-6 col-lg-4 berita-item">
+            <div
+              class="card h-100 rounded-1 border border-light-subtle shadow-none"
+            >
+              <div
+                class="bg-body-secondary bg-opacity-50 d-flex flex-column align-items-center justify-content-center text-secondary"
+                style="height: 220px"
               >
-                KABAR TERBARU
-              </span>
-              <h2 class="section-title fw-bold mb-0">Jelajahi Berita</h2>
-            </div>
-            <span class="text-secondary small">
-              Kegiatan, pengetahuan, dan cerita dari SINERGI
-            </span>
-          </div>
+                <i class="bi bi-image fs-2 mb-1"></i>
+                <span>Gambar placeholder</span>
+              </div>
 
-          <div class="row g-4" id="newsList">
-            <!-- Artikel 1 -->
-            <div class="col-md-6 col-lg-4 news-item">
-              <article class="card news-card bg-white">
-                <img
-                  src="img/berita/kegiatan-pelatihan.jpg"
-                  class="news-image"
-                  alt="Ilustrasi kegiatan pelatihan SINERGI"
-                  onerror="this.src='https://placehold.co/800x500/e7f1ff/0d6efd?text=Kegiatan+Pelatihan'"
-                />
-                <div class="card-body p-4 d-flex flex-column">
-                  <span class="badge rounded-pill category-label px-3 py-2 align-self-start mb-3">
+              <div class="card-body p-4 d-flex flex-column">
+                <div class="d-flex align-items-center gap-3 mb-3">
+                  <span
+                    class="bg-primary-subtle text-primary fw-bold text-uppercase rounded-1 px-2 py-1"
+                    style="font-size: 11px; letter-spacing: 0.06em"
+                  >
                     KEGIATAN
                   </span>
-                  <div class="meta-text mb-2">
-                    <i class="bi bi-calendar3 me-1"></i> Agenda Sanggar
-                  </div>
-                  <h3 class="news-title fw-bold">
-                    Belajar Langsung Melalui Pelatihan dan Praktik Teknologi
-                  </h3>
-                  <p class="news-excerpt mb-3">
-                    Kegiatan praktik menjadi ruang bagi peserta untuk mengenal
-                    komponen, memahami prinsip kerja, dan mencoba proses
-                    pengembangan teknologi tepat guna.
-                  </p>
-                  <a href="#" class="read-more mt-auto">
-                    Baca artikel <i class="bi bi-arrow-right ms-1"></i>
-                  </a>
+                  <span class="text-secondary">5 Desember 2026</span>
                 </div>
-              </article>
-            </div>
 
-            <!-- Artikel 2 -->
-            <div class="col-md-6 col-lg-4 news-item">
-              <article class="card news-card bg-white">
-                <img
-                  src="img/berita/inovasi-energi.jpg"
-                  class="news-image"
-                  alt="Ilustrasi pengembangan inovasi energi"
-                  onerror="this.src='https://placehold.co/800x500/e8f7ef/198754?text=Inovasi+Energi'"
-                />
-                <div class="card-body p-4 d-flex flex-column">
-                  <span class="badge rounded-pill text-success bg-success-subtle px-3 py-2 align-self-start mb-3">
-                    INOVASI
-                  </span>
-                  <div class="meta-text mb-2">
-                    <i class="bi bi-calendar3 me-1"></i> Cerita Inovasi
-                  </div>
-                  <h3 class="news-title fw-bold">
-                    Mengembangkan Ide Energi Terbarukan Menjadi Prototipe
-                  </h3>
-                  <p class="news-excerpt mb-3">
-                    Perjalanan sebuah inovasi dimulai dari mengamati masalah,
-                    menyusun gagasan, merancang solusi, hingga menguji
-                    prototipe secara bertahap.
-                  </p>
-                  <a href="#" class="read-more mt-auto">
-                    Baca artikel <i class="bi bi-arrow-right ms-1"></i>
-                  </a>
-                </div>
-              </article>
-            </div>
+                <h5 class="fw-bold fs-5 text-dark mb-2" style="line-height: 1.35">
+                  Workshop kincir angin mini digelar di tiga sekolah pesisir
+                </h5>
 
-            <!-- Artikel 3 -->
-            <div class="col-md-6 col-lg-4 news-item">
-              <article class="card news-card bg-white">
-                <img
-                  src="img/berita/kolaborasi-tim.jpg"
-                  class="news-image"
-                  alt="Ilustrasi kolaborasi anggota sanggar"
-                  onerror="this.src='https://placehold.co/800x500/fff4df/9a6700?text=Kolaborasi+Tim'"
-                />
-                <div class="card-body p-4 d-flex flex-column">
-                  <span class="badge rounded-pill text-warning-emphasis bg-warning-subtle px-3 py-2 align-self-start mb-3">
-                    KOLABORASI
-                  </span>
-                  <div class="meta-text mb-2">
-                    <i class="bi bi-calendar3 me-1"></i> Cerita Sanggar
-                  </div>
-                  <h3 class="news-title fw-bold">
-                    Kolaborasi dan Riset sebagai Bekal Menciptakan Solusi
-                  </h3>
-                  <p class="news-excerpt mb-3">
-                    Diskusi, pembagian peran, dan pendampingan membantu anggota
-                    mengembangkan kemampuan sekaligus menyempurnakan gagasan
-                    bersama.
-                  </p>
-                  <a href="#" class="read-more mt-auto">
-                    Baca artikel <i class="bi bi-arrow-right ms-1"></i>
+                <p class="text-secondary mb-4" style="line-height: 1.6">
+                  Peserta belajar merakit turbin sederhana dan mengukur daya yang
+                  dihasilkan di area terbuka.
+                </p>
+
+                <div class="mt-auto">
+                  <a
+                    href="#"
+                    class="link-primary text-decoration-none fw-medium d-inline-flex align-items-center gap-1"
+                    data-bs-toggle="modal"
+                    data-bs-target="#beritaModal2"
+                  >
+                    <span>Baca selengkapnya</span>
+                    <i class="bi bi-arrow-right"></i>
                   </a>
                 </div>
-              </article>
+              </div>
             </div>
           </div>
 
-          <div id="emptySearch" class="text-center py-5 d-none">
-            <i class="bi bi-search fs-1 text-secondary"></i>
-            <p class="text-secondary mt-3 mb-0">
-              Berita yang kamu cari belum ditemukan.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <!-- Ajakan -->
-      <section class="py-5">
-        <div class="container">
-          <div class="newsletter-box p-4 p-md-5 text-center">
+          <!-- Berita 3 -->
+          <div class="col-12 col-md-6 col-lg-4 berita-item">
             <div
-              class="d-inline-flex align-items-center justify-content-center rounded-3 bg-white text-primary mb-3"
-              style="width: 52px; height: 52px; font-size: 1.4rem"
+              class="card h-100 rounded-1 border border-light-subtle shadow-none"
             >
-              <i class="bi bi-lightbulb-fill"></i>
+              <div
+                class="bg-body-secondary bg-opacity-50 d-flex flex-column align-items-center justify-content-center text-secondary"
+                style="height: 220px"
+              >
+                <i class="bi bi-image fs-2 mb-1"></i>
+                <span>Gambar placeholder</span>
+              </div>
+
+              <div class="card-body p-4 d-flex flex-column">
+                <div class="d-flex align-items-center gap-3 mb-3">
+                  <span
+                    class="bg-success-subtle text-success fw-bold text-uppercase rounded-1 px-2 py-1"
+                    style="font-size: 11px; letter-spacing: 0.06em"
+                  >
+                    INOVASI ENERGI
+                  </span>
+                  <span class="text-secondary">28 November 2026</span>
+                </div>
+
+                <h5 class="fw-bold fs-5 text-dark mb-2" style="line-height: 1.35">
+                  SINERGI menjalin kerja sama dengan komunitas energi desa
+                </h5>
+
+                <p class="text-secondary mb-4" style="line-height: 1.6">
+                  Kerja sama ini membuka program pendampingan bagi pelajar untuk
+                  membangun biogas skala rumah tangga.
+                </p>
+
+                <div class="mt-auto">
+                  <a
+                    href="#"
+                    class="link-primary text-decoration-none fw-medium d-inline-flex align-items-center gap-1"
+                    data-bs-toggle="modal"
+                    data-bs-target="#beritaModal3"
+                  >
+                    <span>Baca selengkapnya</span>
+                    <i class="bi bi-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
             </div>
-            <h2 class="fw-bold mb-2">Punya cerita bersama SINERGI?</h2>
-            <p
-              class="text-secondary mx-auto mb-4"
-              style="max-width: 620px; line-height: 1.8; font-size: 14px"
+          </div>
+
+          <!-- Berita 4 -->
+          <div class="col-12 col-md-6 col-lg-4 berita-item">
+            <div
+              class="card h-100 rounded-1 border border-light-subtle shadow-none"
             >
-              Setiap proses belajar, karya, dan pencapaian memiliki cerita.
-              Mari terus ikuti perjalanan SINERGI dalam mengembangkan inovasi
-              untuk masa depan berkelanjutan.
-            </p>
-            <a
-              href="mailto:sinergikonversienergi@gmail.com"
-              class="btn btn-primary fw-semibold px-4 py-2"
-            >
-              Hubungi SINERGI
-              <i class="bi bi-arrow-right ms-2"></i>
-            </a>
+              <div
+                class="bg-body-secondary bg-opacity-50 d-flex flex-column align-items-center justify-content-center text-secondary"
+                style="height: 220px"
+              >
+                <i class="bi bi-image fs-2 mb-1"></i>
+                <span>Gambar placeholder</span>
+              </div>
+
+              <div class="card-body p-4 d-flex flex-column">
+                <div class="d-flex align-items-center gap-3 mb-3">
+                  <span
+                    class="bg-warning-subtle text-warning-emphasis fw-bold text-uppercase rounded-1 px-2 py-1"
+                    style="font-size: 11px; letter-spacing: 0.06em"
+                  >
+                    KOLABORASI TIM
+                  </span>
+                  <span class="text-secondary">20 November 2026</span>
+                </div>
+
+                <h5 class="fw-bold fs-5 text-dark mb-2" style="line-height: 1.35">
+                  Pendaftaran gelombang pertama program Januari 2027 dibuka
+                </h5>
+
+                <p class="text-secondary mb-4" style="line-height: 1.6">
+                  Empat program pelatihan dibuka untuk pelajar SMP dan SMA.
+                  Kuota terbatas untuk setiap kelas.
+                </p>
+
+                <div class="mt-auto">
+                  <a
+                    href="#"
+                    class="link-primary text-decoration-none fw-medium d-inline-flex align-items-center gap-1"
+                    data-bs-toggle="modal"
+                    data-bs-target="#beritaModal4"
+                  >
+                    <span>Baca selengkapnya</span>
+                    <i class="bi bi-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
-      </section>
-    </main>
+      </div>
+    </section>
+
+    <!-- Modal Berita 1 -->
+    <div class="modal fade" id="beritaModal1" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content rounded-3 border-0 shadow">
+          <div class="modal-header border-bottom-0 pb-0">
+            <div class="d-flex align-items-center gap-2">
+              <span class="badge bg-success-subtle text-success">PRESTASI</span>
+              <span class="text-secondary">12 Desember 2026</span>
+            </div>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Tutup"
+            ></button>
+          </div>
+          <div class="modal-body pt-2">
+            <h4 class="fw-bold mb-3">
+              Dari Gagasan Menjadi Karya: Semangat Inovasi di Sanggar Konversi
+              Energi
+            </h4>
+            <p class="text-secondary mb-3" style="line-height: 1.75">
+              Mengenal proses belajar dan berkarya di SINERGI, tempat pelajar
+              mengeksplorasi ilmu konversi energi, mengembangkan prototype,
+              serta berkolaborasi menciptakan solusi teknologi tepat guna.
+            </p>
+            <p class="text-secondary mb-0" style="line-height: 1.75">
+              Selama proses pembinaan, peserta tidak hanya mempelajari teori
+              dasar kelistrikan dan energi terbarukan, tetapi juga merakit alat
+              secara langsung, mengujinya di lapangan, hingga mempresentasikan
+              hasil karya di berbagai ajang kompetisi dan pameran.
+            </p>
+          </div>
+          <div class="modal-footer border-top-0 pt-0">
+            <button
+              type="button"
+              class="btn btn-secondary btn-sm"
+              data-bs-dismiss="modal"
+            >
+              Tutup
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal Berita 2 -->
+    <div class="modal fade" id="beritaModal2" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content rounded-3 border-0 shadow">
+          <div class="modal-header border-bottom-0 pb-0">
+            <div class="d-flex align-items-center gap-2">
+              <span class="badge bg-primary-subtle text-primary">KEGIATAN</span>
+              <span class="text-secondary">5 Desember 2026</span>
+            </div>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Tutup"
+            ></button>
+          </div>
+          <div class="modal-body pt-2">
+            <h4 class="fw-bold mb-3">
+              Workshop kincir angin mini digelar di tiga sekolah pesisir
+            </h4>
+            <p class="text-secondary mb-3" style="line-height: 1.75">
+              Peserta belajar merakit turbin sederhana dan mengukur daya yang
+              dihasilkan di area terbuka.
+            </p>
+            <p class="text-secondary mb-0" style="line-height: 1.75">
+              Kegiatan praktik langsung ini mengajak siswa memahami hubungan
+              bentuk bilah, kecepatan angin, dan keluaran tegangan listrik
+              secara terukur.
+            </p>
+          </div>
+          <div class="modal-footer border-top-0 pt-0">
+            <button
+              type="button"
+              class="btn btn-secondary btn-sm"
+              data-bs-dismiss="modal"
+            >
+              Tutup
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal Berita 3 -->
+    <div class="modal fade" id="beritaModal3" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content rounded-3 border-0 shadow">
+          <div class="modal-header border-bottom-0 pb-0">
+            <div class="d-flex align-items-center gap-2">
+              <span class="badge bg-success-subtle text-success"
+                >INOVASI ENERGI</span
+              >
+              <span class="text-secondary">28 November 2026</span>
+            </div>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Tutup"
+            ></button>
+          </div>
+          <div class="modal-body pt-2">
+            <h4 class="fw-bold mb-3">
+              SINERGI menjalin kerja sama dengan komunitas energi desa
+            </h4>
+            <p class="text-secondary mb-3" style="line-height: 1.75">
+              Kerja sama ini membuka program pendampingan bagi pelajar untuk
+              membangun biogas skala rumah tangga.
+            </p>
+            <p class="text-secondary mb-0" style="line-height: 1.75">
+              Melalui kolaborasi ini, peserta dapat melihat langsung penerapan
+              teknologi bioenergi di masyarakat sekaligus merancang solusi yang
+              relevan dengan kebutuhan warga.
+            </p>
+          </div>
+          <div class="modal-footer border-top-0 pt-0">
+            <button
+              type="button"
+              class="btn btn-secondary btn-sm"
+              data-bs-dismiss="modal"
+            >
+              Tutup
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal Berita 4 -->
+    <div class="modal fade" id="beritaModal4" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content rounded-3 border-0 shadow">
+          <div class="modal-header border-bottom-0 pb-0">
+            <div class="d-flex align-items-center gap-2">
+              <span class="badge bg-warning-subtle text-warning-emphasis"
+                >KOLABORASI TIM</span
+              >
+              <span class="text-secondary">20 November 2026</span>
+            </div>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Tutup"
+            ></button>
+          </div>
+          <div class="modal-body pt-2">
+            <h4 class="fw-bold mb-3">
+              Pendaftaran gelombang pertama program Januari 2027 dibuka
+            </h4>
+            <p class="text-secondary mb-3" style="line-height: 1.75">
+              Empat program pelatihan dibuka untuk pelajar SMP dan SMA. Kuota
+              terbatas untuk setiap kelas agar pendampingan praktik berjalan
+              maksimal.
+            </p>
+            <p class="text-secondary mb-0" style="line-height: 1.75">
+              Calon peserta dapat memilih kelas Dasar Konversi Energi, Robotika
+              &amp; Mikrokontroler, Energi Surya &amp; Angin, maupun Desain
+              Prototipe Inovasi melalui halaman pendaftaran pelatihan.
+            </p>
+          </div>
+          <div class="modal-footer border-top-0 pt-0">
+            <a href="pelatihan.html" class="btn btn-primary btn-sm">
+              Ke Halaman Pelatihan
+            </a>
+            <button
+              type="button"
+              class="btn btn-secondary btn-sm"
+              data-bs-dismiss="modal"
+            >
+              Tutup
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <!-- Footer -->
-    <footer class="bg-white border-top border-light-subtle">
+    <footer class="bg-white border-top border-light-subtle mt-5">
       <div class="container py-5">
         <div class="row gy-4 gx-lg-5">
           <div class="col-12 col-md-6 col-lg-4">
             <a
               class="d-inline-flex align-items-center gap-2 text-decoration-none text-dark mb-3"
-              href="index.html#beranda"
+              href="index.html"
             >
               <img
                 src="img/images.jpeg"
@@ -416,10 +610,8 @@
                 </small>
               </div>
             </a>
-            <p
-              class="text-secondary small mb-0 pe-lg-4"
-              style="line-height: 1.7"
-            >
+
+            <p class="text-secondary mb-0 pe-lg-4" style="line-height: 1.7">
               Sanggar pembelajaran konversi energi, gaya, dan inovasi untuk
               pelajar.
             </p>
@@ -433,12 +625,12 @@
               Kontak Resmi
             </h6>
             <ul
-              class="list-unstyled text-secondary small d-flex flex-column gap-2 mb-0"
+              class="list-unstyled text-secondary d-flex flex-column gap-2 mb-0"
             >
               <li>[Alamat lengkap sanggar]</li>
               <li>[Nomor telepon sanggar]</li>
               <li>[Nomor WhatsApp resmi]</li>
-              <li>sinergikonversienergi@gmail.com</li>
+              <li>[Alamat email resmi]</li>
             </ul>
           </div>
 
@@ -450,7 +642,7 @@
               Jam Layanan
             </h6>
             <ul
-              class="list-unstyled text-secondary small d-flex flex-column gap-2 mb-0"
+              class="list-unstyled text-secondary d-flex flex-column gap-2 mb-0"
             >
               <li style="line-height: 1.6">Senin – Jumat, 08.00–16.00 WIB</li>
               <li>Sabtu, 08.00–12.00 WIB</li>
@@ -464,11 +656,9 @@
             >
               Halaman
             </h6>
-            <ul class="list-unstyled small d-flex flex-column gap-2 mb-0">
+            <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
               <li>
-                <a
-                  href="index.html#beranda"
-                  class="text-secondary text-decoration-none"
+                <a href="index.html" class="text-secondary text-decoration-none"
                   >Beranda</a
                 >
               </li>
@@ -481,13 +671,6 @@
               </li>
               <li>
                 <a
-                  href="berita.html"
-                  class="text-secondary text-decoration-none"
-                  >Berita</a
-                >
-              </li>
-              <li>
-                <a
                   href="pelatihan.html"
                   class="text-secondary text-decoration-none"
                   >Pelatihan</a
@@ -495,9 +678,15 @@
               </li>
               <li>
                 <a
-                  href="prestasiAlumni.html"
+                  href="prestasi-alumni.html"
                   class="text-secondary text-decoration-none"
-                  >Prestasi &amp; Alumni</a
+                >
+                  Prestasi &amp; Alumni
+                </a>
+              </li>
+              <li>
+                <a href="berita.html" class="text-secondary text-decoration-none"
+                  >Berita</a
                 >
               </li>
             </ul>
@@ -508,7 +697,7 @@
       <div class="border-top border-light-subtle">
         <div class="container py-4">
           <div
-            class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 text-secondary small text-center text-sm-start"
+            class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 text-secondary text-center text-sm-start"
           >
             <span>&copy; 2026 SINERGI &mdash; Sanggar Konversi Energi</span>
             <span>Semua hak dilindungi</span>
@@ -520,9 +709,9 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
     <script>
       const mainNavbar = document.getElementById("mainNavbar");
-      const newsSearch = document.getElementById("newsSearch");
-      const newsItems = document.querySelectorAll(".news-item");
-      const emptySearch = document.getElementById("emptySearch");
+      const searchInput = document.getElementById("searchBerita");
+      const beritaItems = document.querySelectorAll(".berita-item");
+      const emptyAlert = document.getElementById("emptySearchAlert");
 
       window.addEventListener("scroll", () => {
         if (window.scrollY > 10) {
@@ -532,20 +721,18 @@
         }
       });
 
-      // Pencarian berita berdasarkan judul dan ringkasan artikel
-      newsSearch.addEventListener("input", () => {
-        const keyword = newsSearch.value.toLowerCase().trim();
+      searchInput.addEventListener("input", () => {
+        const keyword = searchInput.value.toLowerCase().trim();
         let visibleCount = 0;
 
-        newsItems.forEach((item) => {
-          const content = item.textContent.toLowerCase();
-          const isMatch = content.includes(keyword);
-
-          item.classList.toggle("d-none", !isMatch);
-          if (isMatch) visibleCount++;
+        beritaItems.forEach((item) => {
+          const text = item.textContent.toLowerCase();
+          const match = text.includes(keyword);
+          item.classList.toggle("d-none", !match);
+          if (match) visibleCount++;
         });
 
-        emptySearch.classList.toggle("d-none", visibleCount !== 0);
+        emptyAlert.classList.toggle("d-none", visibleCount > 0);
       });
     </script>
   </body>
