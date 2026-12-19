@@ -1,466 +1,683 @@
 <!doctype html>
 <html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Prestasi &amp; Alumni - Sinergi Sanggar Konversi Energi</title>
 
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Prestasi &amp; Alumni - Sinergi Sanggar Konversi Energi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet"
-  />
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
-    rel="stylesheet"
-  />
-  <link
-    rel="stylesheet"
-    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
-  />
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
 
-  <style>
-    html {
-      scroll-behavior: smooth;
-    }
+      body {
+        font-family: "Inter", sans-serif;
+        text-align: justify;
+        text-justify: inter-word;
+      }
 
-    body {
-      font-family: "Inter", sans-serif;
-      text-align: justify;
-      text-justify: inter-word;
-    }
+      .navbar .nav-link.active {
+        font-weight: 600 !important;
+        color: #0d6efd !important;
+        background-color: #e7f1ff !important;
+      }
 
-    .navbar .nav-link.active {
-      font-weight: 600 !important;
-      color: #0d6efd !important;
-      background-color: #e7f1ff !important;
-    }
+      .navbar,
+      .navbar *,
+      .btn,
+      .badge,
+      .alert,
+      .modal-header,
+      .modal-footer,
+      .input-group,
+      .form-label,
+      .form-control,
+      .form-select,
+      .card-header,
+      .pagination,
+      .breadcrumb,
+      .nav,
+      .dropdown-menu,
+      table,
+      th,
+      td,
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6,
+      .text-center,
+      .text-start,
+      .text-end {
+        text-align: inherit;
+      }
 
-    .navbar,
-    .navbar *,
-    .btn,
-    .badge,
-    .alert,
-    .modal-header,
-    .modal-footer,
-    .input-group,
-    .form-label,
-    .form-control,
-    .form-select,
-    .card-header,
-    .pagination,
-    .breadcrumb,
-    .nav,
-    .dropdown-menu,
-    table,
-    th,
-    td,
-    h1,
-    h2,
-    h3,
-    h4,
-    h5,
-    h6,
-    .text-center,
-    .text-start,
-    .text-end {
-      text-align: inherit;
-    }
+      .text-center {
+        text-align: center !important;
+      }
 
-    .text-center {
-      text-align: center !important;
-    }
+      .text-start {
+        text-align: left !important;
+      }
 
-    .text-start {
-      text-align: left !important;
-    }
+      .text-end {
+        text-align: right !important;
+      }
 
-    .text-end {
-      text-align: right !important;
-    }
+      .navbar,
+      .btn,
+      .badge,
+      .modal-header,
+      .modal-footer,
+      .input-group-text,
+      .form-label,
+      th {
+        text-align: left;
+      }
+    </style>
+  </head>
 
-    .navbar,
-    .btn,
-    .badge,
-    .modal-header,
-    .modal-footer,
-    .input-group-text,
-    .form-label,
-    th {
-      text-align: left;
-    }
-  </style>
-</head>
-
-<body>
-  <!-- Navbar -->
-  <nav id="mainNavbar" class="navbar navbar-expand-lg sticky-top bg-white py-2 py-lg-3 border-bottom border-light-subtle">
-    <div class="container">
-      <a class="navbar-brand fw-bold d-flex align-items-center gap-2 py-0" style="font-size: 0.95rem"
-        href="index.html#beranda">
-        <img src="img/images.png" alt="Logo Sinergi" height="40"
-          class="rounded object-fit-cover flex-shrink-0" />
-      </a>
-
-      <button class="navbar-toggler border-0 shadow-none p-1" type="button" data-bs-toggle="collapse"
-        data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
-        aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon" style="width: 1.25rem; height: 1.25rem"></span>
-      </button>
-
-      <div class="collapse navbar-collapse" id="navbarNavDropdown">
-        <ul class="navbar-nav ms-auto gap-1 gap-lg-2 mt-2 mt-lg-0">
-          <li class="nav-item">
-            <a id="nav-beranda" class="nav-link rounded px-2 px-lg-3 py-1 py-lg-2"
-              style="font-size: 12.5px; font-weight: 500" href="index.html#beranda">
-              Beranda
-            </a>
-          </li>
-          <li class="nav-item">
-            <a id="nav-tentang" class="nav-link rounded px-2 px-lg-3 py-1 py-lg-2"
-              style="font-size: 12.5px; font-weight: 500" href="index.html#tentang">
-              Tentang
-            </a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link rounded px-2 px-lg-3 py-1 py-lg-2"
-              style="font-size: 12.5px; font-weight: 500" href="inovasi.html">
-              Produk
-            </a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link rounded px-2 px-lg-3 py-1 py-lg-2"
-              style="font-size: 12.5px; font-weight: 500" href="berita.html">
-              Berita
-            </a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link rounded px-2 px-lg-3 py-1 py-lg-2"
-              style="font-size: 12.5px; font-weight: 500" href="pelatihan.html">
-              Pelatihan
-            </a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link active rounded px-2 px-lg-3 py-1 py-lg-2"
-              style="font-size: 12.5px; font-weight: 500" href="prestasiAlumni.html">
-              Prestasi &amp; Alumni
-            </a>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </nav>
-
-  <main>
-    <!-- Prestasi -->
-    <section class="py-4 py-md-5">
+  <body>
+    <!-- Navbar -->
+    <nav
+      id="mainNavbar"
+      class="navbar navbar-expand-lg sticky-top bg-white py-2 py-lg-3 border-bottom border-light-subtle"
+    >
       <div class="container">
-        <div class="mb-4 pb-2 border-bottom border-light-subtle">
-          <span class="badge rounded-pill text-primary bg-primary-subtle px-3 py-2 mb-2 fw-semibold small">
-            Prestasi
-          </span>
-          <h1 class="fw-bold fs-4 text-dark mb-1 mt-1">
-            Capaian yang kami banggakan.
-          </h1>
-          <p class="text-secondary small mb-0" style="line-height: 1.6; text-align: justify;">
-            Penghargaan dan prestasi peserta sanggar dalam lomba dan pameran inovasi energi.
-          </p>
-        </div>
+        <a
+          class="navbar-brand fw-bold d-flex align-items-center gap-2 py-0"
+          style="font-size: 0.95rem"
+          href="index.html#beranda"
+        >
+          <img
+            src="img/images.png"
+            alt="Logo Sinergi"
+            height="40"
+            class="rounded object-fit-cover flex-shrink-0"
+          />
+        </a>
 
-        <div class="row g-3 g-md-4">
-          <div class="col-12 col-sm-6 col-lg-4">
-            <div class="card h-100 rounded-2 border border-light-subtle shadow-none p-3 p-lg-4 d-flex flex-column min-w-0">
-              <div class="d-flex align-items-center justify-content-between gap-2 mb-3">
-                <span class="badge rounded-pill bg-light text-dark border border-light-subtle px-2 py-1 small">
-                  2025
-                </span>
-                <div class="rounded-circle bg-warning-subtle text-warning-emphasis d-flex align-items-center justify-content-center flex-shrink-0"
-                  style="width: 36px; height: 36px;">
-                  <i class="bi bi-award small"></i>
-                </div>
-              </div>
-              <div class="mb-2">
-                <span class="badge bg-success-subtle text-success fw-semibold text-uppercase rounded-1 px-2 py-1">
-                  TINGKAT NASIONAL
-                </span>
-              </div>
-              <h2 class="fw-bold fs-6 text-dark mb-1">
-                Penghargaan Karya Inovasi Pelajar
-              </h2>
-              <p class="text-secondary small mb-0" style="line-height: 1.55; text-align: justify;">
-                Desain lampu malam otomatis bertenaga surya.
-              </p>
-            </div>
-          </div>
+        <button
+          class="navbar-toggler border-0 shadow-none p-1"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavDropdown"
+          aria-controls="navbarNavDropdown"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span
+            class="navbar-toggler-icon"
+            style="width: 1.25rem; height: 1.25rem"
+          ></span>
+        </button>
 
-          <div class="col-12 col-sm-6 col-lg-4">
-            <div class="card h-100 rounded-2 border border-light-subtle shadow-none p-3 p-lg-4 d-flex flex-column min-w-0">
-              <div class="d-flex align-items-center justify-content-between gap-2 mb-3">
-                <span class="badge rounded-pill bg-light text-dark border border-light-subtle px-2 py-1 small">
-                  2025
-                </span>
-                <div class="rounded-circle bg-warning-subtle text-warning-emphasis d-flex align-items-center justify-content-center flex-shrink-0"
-                  style="width: 36px; height: 36px;">
-                  <i class="bi bi-award small"></i>
-                </div>
-              </div>
-              <div class="mb-2">
-                <span class="badge bg-success-subtle text-success fw-semibold text-uppercase rounded-1 px-2 py-1">
-                  TINGKAT KOTA
-                </span>
-              </div>
-              <h2 class="fw-bold fs-6 text-dark mb-1">
-                Juara Harapan Lomba Desain Produk
-              </h2>
-              <p class="text-secondary small mb-0" style="line-height: 1.55; text-align: justify;">
-                Konsep alat pengolah sampah organik menjadi biogas.
-              </p>
-            </div>
-          </div>
-
-          <div class="col-12 col-sm-6 col-lg-4">
-            <div class="card h-100 rounded-2 border border-light-subtle shadow-none p-3 p-lg-4 d-flex flex-column min-w-0">
-              <div class="d-flex align-items-center justify-content-between gap-2 mb-3">
-                <span class="badge rounded-pill bg-light text-dark border border-light-subtle px-2 py-1 small">
-                  2026
-                </span>
-                <div class="rounded-circle bg-warning-subtle text-warning-emphasis d-flex align-items-center justify-content-center flex-shrink-0"
-                  style="width: 36px; height: 36px;">
-                  <i class="bi bi-award small"></i>
-                </div>
-              </div>
-              <div class="mb-2">
-                <span class="badge bg-success-subtle text-success fw-semibold text-uppercase rounded-1 px-2 py-1">
-                  TINGKAT NASIONAL
-                </span>
-              </div>
-              <h2 class="fw-bold fs-6 text-dark mb-1">
-                Juara 1 Lomba Inovasi Energi Terbarukan
-              </h2>
-              <p class="text-secondary small mb-0" style="line-height: 1.55; text-align: justify;">
-                Kategori pembangkit surya skala rumah tangga.
-              </p>
-            </div>
-          </div>
-
-          <div class="col-12 col-sm-6 col-lg-4">
-            <div class="card h-100 rounded-2 border border-light-subtle shadow-none p-3 p-lg-4 d-flex flex-column min-w-0">
-              <div class="d-flex align-items-center justify-content-between gap-2 mb-3">
-                <span class="badge rounded-pill bg-light text-dark border border-light-subtle px-2 py-1 small">
-                  2026
-                </span>
-                <div class="rounded-circle bg-warning-subtle text-warning-emphasis d-flex align-items-center justify-content-center flex-shrink-0"
-                  style="width: 36px; height: 36px;">
-                  <i class="bi bi-award small"></i>
-                </div>
-              </div>
-              <div class="mb-2">
-                <span class="badge bg-success-subtle text-success fw-semibold text-uppercase rounded-1 px-2 py-1">
-                  TINGKAT PROVINSI
-                </span>
-              </div>
-              <h2 class="fw-bold fs-6 text-dark mb-1">
-                Finalis Pameran Sains Pelajar
-              </h2>
-              <p class="text-secondary small mb-0" style="line-height: 1.55; text-align: justify;">
-                Prototipe kincir angin mini dengan sistem penyimpanan daya.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Jejak Alumni -->
-    <section class="pt-2 pb-4 pb-md-5">
-      <div class="container">
-        <h2 class="fw-bold fs-5 text-dark mb-3">Jejak Alumni</h2>
-
-        <div class="row g-3 g-md-4">
-          <div class="col-12 col-sm-6 col-lg-4">
-            <div class="card h-100 rounded-2 border border-light-subtle shadow-none p-3 p-lg-4 d-flex flex-column min-w-0">
-              <div class="d-flex align-items-center gap-3 mb-3">
-                <div class="rounded-circle bg-primary-subtle text-primary fw-bold d-flex align-items-center justify-content-center flex-shrink-0 small"
-                  style="width: 44px; height: 44px;">
-                  RP
-                </div>
-                <div class="min-w-0">
-                  <h3 class="fw-bold fs-6 text-dark mb-0 text-truncate">Rizky Pratama</h3>
-                  <div class="text-success small fw-semibold">Alumni 2019</div>
-                </div>
-              </div>
-
-              <p class="text-secondary small mb-3" style="line-height: 1.55; text-align: justify;">
-                Kini bekerja sebagai teknisi instalasi PLTS di sebuah perusahaan energi swasta.
-              </p>
-
-              <div class="mt-auto pt-3 border-top border-light-subtle">
-                <div class="fw-bold text-dark small mb-1">Jejak kiprah</div>
-                <p class="text-secondary small mb-0" style="line-height: 1.55; text-align: justify;">
-                  Memasang sistem surya untuk puluhan rumah warga dan sekolah di pedesaan.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-12 col-sm-6 col-lg-4">
-            <div class="card h-100 rounded-2 border border-light-subtle shadow-none p-3 p-lg-4 d-flex flex-column min-w-0">
-              <div class="d-flex align-items-center gap-3 mb-3">
-                <div class="rounded-circle bg-primary-subtle text-primary fw-bold d-flex align-items-center justify-content-center flex-shrink-0 small"
-                  style="width: 44px; height: 44px;">
-                  AN
-                </div>
-                <div class="min-w-0">
-                  <h3 class="fw-bold fs-6 text-dark mb-0 text-truncate">Anindya Putri</h3>
-                  <div class="text-success small fw-semibold">Alumni 2020</div>
-                </div>
-              </div>
-
-              <p class="text-secondary small mb-3" style="line-height: 1.55; text-align: justify;">
-                Mahasiswi teknik elektro yang fokus pada sistem penyimpanan energi.
-              </p>
-
-              <div class="mt-auto pt-3 border-top border-light-subtle">
-                <div class="fw-bold text-dark small mb-1">Jejak kiprah</div>
-                <p class="text-secondary small mb-0" style="line-height: 1.55; text-align: justify;">
-                  Juara pada kompetisi karya tulis ilmiah bidang energi terbarukan.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-12 col-sm-6 col-lg-4">
-            <div class="card h-100 rounded-2 border border-light-subtle shadow-none p-3 p-lg-4 d-flex flex-column min-w-0">
-              <div class="d-flex align-items-center gap-3 mb-3">
-                <div class="rounded-circle bg-primary-subtle text-primary fw-bold d-flex align-items-center justify-content-center flex-shrink-0 small"
-                  style="width: 44px; height: 44px;">
-                  BS
-                </div>
-                <div class="min-w-0">
-                  <h3 class="fw-bold fs-6 text-dark mb-0 text-truncate">Bagas Saputra</h3>
-                  <div class="text-success small fw-semibold">Alumni 2021</div>
-                </div>
-              </div>
-
-              <p class="text-secondary small mb-3" style="line-height: 1.55; text-align: justify;">
-                Pendiri usaha kecil pengolahan limbah organik menjadi energi dan pupuk.
-              </p>
-
-              <div class="mt-auto pt-3 border-top border-light-subtle">
-                <div class="fw-bold text-dark small mb-1">Jejak kiprah</div>
-                <p class="text-secondary small mb-0" style="line-height: 1.55; text-align: justify;">
-                  Menjadi mentor muda untuk peserta baru di sanggar.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- Footer -->
-  <footer class="bg-white border-top border-light-subtle">
-    <div class="container py-4 mt-4">
-      <div class="row gy-4 gx-lg-5 justify-content-between">
-        <div class="col-12 col-md-6 col-lg-3">
-          <a class="d-inline-flex align-items-center gap-2 text-decoration-none text-dark mb-2"
-            href="index.html#beranda">
-            <img src="img/images.png" alt="Logo SINERGI" height="48"
-              class="rounded-2 object-fit-contain flex-shrink-0">
-          </a>
-          <p class="text-secondary small mb-0" style="line-height: 1.65; text-align: justify;">
-            Sanggar pembelajaran konversi energi, gaya, dan inovasi untuk pelajar.
-          </p>
-        </div>
-
-        <div class="col-12 col-sm-6 col-lg-3">
-          <h2 class="fw-bold text-uppercase text-dark small mb-2">Kontak Resmi</h2>
-          <ul class="list-unstyled text-secondary small d-flex flex-column gap-1 mb-0">
-            <li>
-              <a href="https://maps.app.goo.gl/2F1YrMu4Jac2hsUk9?g_st=aw" target="_blank"
-                rel="noopener noreferrer" class="link-secondary text-decoration-none">
-                Jl. Bend Jago No.53, Kemayoran, Jakarta
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="navbar-nav ms-auto gap-1 gap-lg-2 mt-2 mt-lg-0">
+            <li class="nav-item">
+              <a
+                id="nav-beranda"
+                class="nav-link rounded px-2 px-lg-3 py-1 py-lg-2"
+                style="font-size: 12.5px; font-weight: 500"
+                href="index.html#beranda"
+              >
+                Beranda
               </a>
             </li>
-            <li>
-              <a href="https://wa.me/6281807523841" target="_blank" rel="noopener noreferrer"
-                class="link-secondary text-decoration-none">
-                +62-818-0752-3841
+            <li class="nav-item">
+              <a
+                id="nav-tentang"
+                class="nav-link rounded px-2 px-lg-3 py-1 py-lg-2"
+                style="font-size: 12.5px; font-weight: 500"
+                href="index.html#tentang"
+              >
+                Tentang
               </a>
             </li>
-            <li>
-              <a href="mailto:sinergikonversienergi@gmail.com" class="link-secondary text-decoration-none">
-                sinergikonversienergi@gmail.com
+            <li class="nav-item">
+              <a
+                class="nav-link rounded px-2 px-lg-3 py-1 py-lg-2"
+                style="font-size: 12.5px; font-weight: 500"
+                href="inovasi.html"
+              >
+                Produk
+              </a>
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link rounded px-2 px-lg-3 py-1 py-lg-2"
+                style="font-size: 12.5px; font-weight: 500"
+                href="berita.html"
+              >
+                Berita
+              </a>
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link rounded px-2 px-lg-3 py-1 py-lg-2"
+                style="font-size: 12.5px; font-weight: 500"
+                href="pelatihan.html"
+              >
+                Pelatihan
+              </a>
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link active rounded px-2 px-lg-3 py-1 py-lg-2"
+                style="font-size: 12.5px; font-weight: 500"
+                href="prestasiAlumni.html"
+              >
+                Prestasi &amp; Alumni
               </a>
             </li>
           </ul>
         </div>
+      </div>
+    </nav>
 
-        <div class="col-12 col-sm-6 col-lg-3">
-          <h2 class="fw-bold text-uppercase text-dark small mb-2">Sosial Media</h2>
-          <ul class="list-unstyled text-secondary small d-flex flex-column gap-1 mb-0">
-            <li>
-              <a href="#" target="_blank" rel="noopener noreferrer"
-                class="link-secondary text-decoration-none d-inline-flex align-items-center gap-1">
-                <i class="bi bi-instagram"></i>
-                <span>Instagram</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://wa.me/6281807523841" target="_blank" rel="noopener noreferrer"
-                class="link-secondary text-decoration-none d-inline-flex align-items-center gap-1">
-                <i class="bi bi-whatsapp"></i>
-                <span>WhatsApp</span>
-              </a>
-            </li>
-            <li>
-              <a href="mailto:sinergikonversienergi@gmail.com"
-                class="link-secondary text-decoration-none d-inline-flex align-items-center gap-1">
-                <i class="bi bi-envelope"></i>
-                <span>Email</span>
-              </a>
-            </li>
-          </ul>
+    <main>
+      <!-- Prestasi -->
+      <section class="py-4 py-md-5">
+        <div class="container">
+          <div class="mb-3">
+            <a
+              href="index.html#beranda"
+              class="link-secondary text-decoration-none small d-inline-flex align-items-center gap-1"
+            >
+              <i class="bi bi-arrow-left"></i>
+              <span>Kembali ke Beranda</span>
+            </a>
+          </div>
+
+          <div class="mb-4 pb-2 border-bottom border-light-subtle">
+            <span
+              class="badge rounded-pill text-primary bg-primary-subtle px-3 py-2 mb-2 fw-semibold small"
+            >
+              Prestasi
+            </span>
+            <h1 class="fw-bold fs-4 text-dark mb-1 mt-1">
+              Capaian yang kami banggakan.
+            </h1>
+            <p
+              class="text-secondary small mb-0"
+              style="line-height: 1.6; text-align: justify"
+            >
+              Penghargaan dan prestasi peserta sanggar dalam lomba dan pameran
+              inovasi energi.
+            </p>
+          </div>
+
+          <div class="row g-3 g-md-4">
+            <div class="col-12 col-sm-6 col-lg-4">
+              <div
+                class="card h-100 rounded-2 border border-light-subtle shadow-none p-3 p-lg-4 d-flex flex-column min-w-0"
+              >
+                <div
+                  class="d-flex align-items-center justify-content-between gap-2 mb-3"
+                >
+                  <span
+                    class="badge rounded-pill bg-light text-dark border border-light-subtle px-2 py-1 small"
+                  >
+                    2025
+                  </span>
+                  <div
+                    class="rounded-circle bg-warning-subtle text-warning-emphasis d-flex align-items-center justify-content-center flex-shrink-0"
+                    style="width: 36px; height: 36px"
+                  >
+                    <i class="bi bi-award small"></i>
+                  </div>
+                </div>
+                <div class="mb-2">
+                  <span
+                    class="badge bg-success-subtle text-success fw-semibold text-uppercase rounded-1 px-2 py-1"
+                  >
+                    TINGKAT NASIONAL
+                  </span>
+                </div>
+                <h2 class="fw-bold fs-6 text-dark mb-1">
+                  Penghargaan Karya Inovasi Pelajar
+                </h2>
+                <p
+                  class="text-secondary small mb-0"
+                  style="line-height: 1.55; text-align: justify"
+                >
+                  Desain lampu malam otomatis bertenaga surya.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-lg-4">
+              <div
+                class="card h-100 rounded-2 border border-light-subtle shadow-none p-3 p-lg-4 d-flex flex-column min-w-0"
+              >
+                <div
+                  class="d-flex align-items-center justify-content-between gap-2 mb-3"
+                >
+                  <span
+                    class="badge rounded-pill bg-light text-dark border border-light-subtle px-2 py-1 small"
+                  >
+                    2025
+                  </span>
+                  <div
+                    class="rounded-circle bg-warning-subtle text-warning-emphasis d-flex align-items-center justify-content-center flex-shrink-0"
+                    style="width: 36px; height: 36px"
+                  >
+                    <i class="bi bi-award small"></i>
+                  </div>
+                </div>
+                <div class="mb-2">
+                  <span
+                    class="badge bg-success-subtle text-success fw-semibold text-uppercase rounded-1 px-2 py-1"
+                  >
+                    TINGKAT KOTA
+                  </span>
+                </div>
+                <h2 class="fw-bold fs-6 text-dark mb-1">
+                  Juara Harapan Lomba Desain Produk
+                </h2>
+                <p
+                  class="text-secondary small mb-0"
+                  style="line-height: 1.55; text-align: justify"
+                >
+                  Konsep alat pengolah sampah organik menjadi biogas.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-lg-4">
+              <div
+                class="card h-100 rounded-2 border border-light-subtle shadow-none p-3 p-lg-4 d-flex flex-column min-w-0"
+              >
+                <div
+                  class="d-flex align-items-center justify-content-between gap-2 mb-3"
+                >
+                  <span
+                    class="badge rounded-pill bg-light text-dark border border-light-subtle px-2 py-1 small"
+                  >
+                    2026
+                  </span>
+                  <div
+                    class="rounded-circle bg-warning-subtle text-warning-emphasis d-flex align-items-center justify-content-center flex-shrink-0"
+                    style="width: 36px; height: 36px"
+                  >
+                    <i class="bi bi-award small"></i>
+                  </div>
+                </div>
+                <div class="mb-2">
+                  <span
+                    class="badge bg-success-subtle text-success fw-semibold text-uppercase rounded-1 px-2 py-1"
+                  >
+                    TINGKAT NASIONAL
+                  </span>
+                </div>
+                <h2 class="fw-bold fs-6 text-dark mb-1">
+                  Juara 1 Lomba Inovasi Energi Terbarukan
+                </h2>
+                <p
+                  class="text-secondary small mb-0"
+                  style="line-height: 1.55; text-align: justify"
+                >
+                  Kategori pembangkit surya skala rumah tangga.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-lg-4">
+              <div
+                class="card h-100 rounded-2 border border-light-subtle shadow-none p-3 p-lg-4 d-flex flex-column min-w-0"
+              >
+                <div
+                  class="d-flex align-items-center justify-content-between gap-2 mb-3"
+                >
+                  <span
+                    class="badge rounded-pill bg-light text-dark border border-light-subtle px-2 py-1 small"
+                  >
+                    2026
+                  </span>
+                  <div
+                    class="rounded-circle bg-warning-subtle text-warning-emphasis d-flex align-items-center justify-content-center flex-shrink-0"
+                    style="width: 36px; height: 36px"
+                  >
+                    <i class="bi bi-award small"></i>
+                  </div>
+                </div>
+                <div class="mb-2">
+                  <span
+                    class="badge bg-success-subtle text-success fw-semibold text-uppercase rounded-1 px-2 py-1"
+                  >
+                    TINGKAT PROVINSI
+                  </span>
+                </div>
+                <h2 class="fw-bold fs-6 text-dark mb-1">
+                  Finalis Pameran Sains Pelajar
+                </h2>
+                <p
+                  class="text-secondary small mb-0"
+                  style="line-height: 1.55; text-align: justify"
+                >
+                  Prototipe kincir angin mini dengan sistem penyimpanan daya.
+                </p>
+              </div>
+            </div>
+          </div>
         </div>
+      </section>
 
-        <div class="col-12 col-sm-6 col-lg-3">
-          <h2 class="fw-bold text-uppercase text-dark small mb-2">Halaman</h2>
-          <ul class="list-unstyled small d-flex flex-column gap-1 mb-0">
-            <li><a href="index.html#beranda" class="link-secondary text-decoration-none">Beranda</a></li>
-            <li><a href="inovasi.html" class="link-secondary text-decoration-none">Produk</a></li>
-            <li><a href="pelatihan.html" class="link-secondary text-decoration-none">Pelatihan</a></li>
-            <li><a href="prestasiAlumni.html" class="link-secondary text-decoration-none">Prestasi &amp; Alumni</a></li>
-          </ul>
+      <!-- Jejak Alumni -->
+      <section class="pt-2 pb-4 pb-md-5">
+        <div class="container">
+          <h2 class="fw-bold fs-5 text-dark mb-3">Jejak Alumni</h2>
+
+          <div class="row g-3 g-md-4">
+            <div class="col-12 col-sm-6 col-lg-4">
+              <div
+                class="card h-100 rounded-2 border border-light-subtle shadow-none p-3 p-lg-4 d-flex flex-column min-w-0"
+              >
+                <div class="d-flex align-items-center gap-3 mb-3">
+                  <div
+                    class="rounded-circle bg-primary-subtle text-primary fw-bold d-flex align-items-center justify-content-center flex-shrink-0 small"
+                    style="width: 44px; height: 44px"
+                  >
+                    RP
+                  </div>
+                  <div class="min-w-0">
+                    <h3 class="fw-bold fs-6 text-dark mb-0 text-truncate">
+                      Rizky Pratama
+                    </h3>
+                    <div class="text-success small fw-semibold">
+                      Alumni 2019
+                    </div>
+                  </div>
+                </div>
+
+                <p
+                  class="text-secondary small mb-3"
+                  style="line-height: 1.55; text-align: justify"
+                >
+                  Kini bekerja sebagai teknisi instalasi PLTS di sebuah
+                  perusahaan energi swasta.
+                </p>
+
+                <div class="mt-auto pt-3 border-top border-light-subtle">
+                  <div class="fw-bold text-dark small mb-1">Jejak kiprah</div>
+                  <p
+                    class="text-secondary small mb-0"
+                    style="line-height: 1.55; text-align: justify"
+                  >
+                    Memasang sistem surya untuk puluhan rumah warga dan sekolah
+                    di pedesaan.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-lg-4">
+              <div
+                class="card h-100 rounded-2 border border-light-subtle shadow-none p-3 p-lg-4 d-flex flex-column min-w-0"
+              >
+                <div class="d-flex align-items-center gap-3 mb-3">
+                  <div
+                    class="rounded-circle bg-primary-subtle text-primary fw-bold d-flex align-items-center justify-content-center flex-shrink-0 small"
+                    style="width: 44px; height: 44px"
+                  >
+                    AN
+                  </div>
+                  <div class="min-w-0">
+                    <h3 class="fw-bold fs-6 text-dark mb-0 text-truncate">
+                      Anindya Putri
+                    </h3>
+                    <div class="text-success small fw-semibold">
+                      Alumni 2020
+                    </div>
+                  </div>
+                </div>
+
+                <p
+                  class="text-secondary small mb-3"
+                  style="line-height: 1.55; text-align: justify"
+                >
+                  Mahasiswi teknik elektro yang fokus pada sistem penyimpanan
+                  energi.
+                </p>
+
+                <div class="mt-auto pt-3 border-top border-light-subtle">
+                  <div class="fw-bold text-dark small mb-1">Jejak kiprah</div>
+                  <p
+                    class="text-secondary small mb-0"
+                    style="line-height: 1.55; text-align: justify"
+                  >
+                    Juara pada kompetisi karya tulis ilmiah bidang energi
+                    terbarukan.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-lg-4">
+              <div
+                class="card h-100 rounded-2 border border-light-subtle shadow-none p-3 p-lg-4 d-flex flex-column min-w-0"
+              >
+                <div class="d-flex align-items-center gap-3 mb-3">
+                  <div
+                    class="rounded-circle bg-primary-subtle text-primary fw-bold d-flex align-items-center justify-content-center flex-shrink-0 small"
+                    style="width: 44px; height: 44px"
+                  >
+                    BS
+                  </div>
+                  <div class="min-w-0">
+                    <h3 class="fw-bold fs-6 text-dark mb-0 text-truncate">
+                      Bagas Saputra
+                    </h3>
+                    <div class="text-success small fw-semibold">
+                      Alumni 2021
+                    </div>
+                  </div>
+                </div>
+
+                <p
+                  class="text-secondary small mb-3"
+                  style="line-height: 1.55; text-align: justify"
+                >
+                  Pendiri usaha kecil pengolahan limbah organik menjadi energi
+                  dan pupuk.
+                </p>
+
+                <div class="mt-auto pt-3 border-top border-light-subtle">
+                  <div class="fw-bold text-dark small mb-1">Jejak kiprah</div>
+                  <p
+                    class="text-secondary small mb-0"
+                    style="line-height: 1.55; text-align: justify"
+                  >
+                    Menjadi mentor muda untuk peserta baru di sanggar.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-top border-light-subtle">
+      <div class="container py-4 mt-4">
+        <div class="row gy-4 gx-lg-5 justify-content-between">
+          <div class="col-12 col-md-6 col-lg-3">
+            <a
+              class="d-inline-flex align-items-center gap-2 text-decoration-none text-dark mb-2"
+              href="index.html#beranda"
+            >
+              <img
+                src="img/images.png"
+                alt="Logo SINERGI"
+                height="48"
+                class="rounded-2 object-fit-contain flex-shrink-0"
+              />
+            </a>
+            <p
+              class="text-secondary small mb-0"
+              style="line-height: 1.65; text-align: justify"
+            >
+              Sanggar pembelajaran konversi energi, gaya, dan inovasi untuk
+              pelajar.
+            </p>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-3">
+            <h2 class="fw-bold text-uppercase text-dark small mb-2">
+              Kontak Resmi
+            </h2>
+            <ul
+              class="list-unstyled text-secondary small d-flex flex-column gap-1 mb-0"
+            >
+              <li>
+                <a
+                  href="https://maps.app.goo.gl/2F1YrMu4Jac2hsUk9?g_st=aw"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="link-secondary text-decoration-none"
+                >
+                  Jl. Bend Jago No.53, Kemayoran, Jakarta
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://wa.me/6281807523841"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="link-secondary text-decoration-none"
+                >
+                  +62-818-0752-3841
+                </a>
+              </li>
+              <li>
+                <a
+                  href="mailto:sinergikonversienergi@gmail.com"
+                  class="link-secondary text-decoration-none"
+                >
+                  sinergikonversienergi@gmail.com
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-3">
+            <h2 class="fw-bold text-uppercase text-dark small mb-2">
+              Sosial Media
+            </h2>
+            <ul
+              class="list-unstyled text-secondary small d-flex flex-column gap-1 mb-0"
+            >
+              <li>
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="link-secondary text-decoration-none d-inline-flex align-items-center gap-1"
+                >
+                  <i class="bi bi-instagram"></i>
+                  <span>Instagram</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://wa.me/6281807523841"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="link-secondary text-decoration-none d-inline-flex align-items-center gap-1"
+                >
+                  <i class="bi bi-whatsapp"></i>
+                  <span>WhatsApp</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="mailto:sinergikonversienergi@gmail.com"
+                  class="link-secondary text-decoration-none d-inline-flex align-items-center gap-1"
+                >
+                  <i class="bi bi-envelope"></i>
+                  <span>Email</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-3">
+            <h2 class="fw-bold text-uppercase text-dark small mb-2">Halaman</h2>
+            <ul class="list-unstyled small d-flex flex-column gap-1 mb-0">
+              <li>
+                <a
+                  href="index.html#beranda"
+                  class="link-secondary text-decoration-none"
+                  >Beranda</a
+                >
+              </li>
+              <li>
+                <a
+                  href="inovasi.html"
+                  class="link-secondary text-decoration-none"
+                  >Produk</a
+                >
+              </li>
+              <li>
+                <a
+                  href="pelatihan.html"
+                  class="link-secondary text-decoration-none"
+                  >Pelatihan</a
+                >
+              </li>
+              <li>
+                <a
+                  href="prestasiAlumni.html"
+                  class="link-secondary text-decoration-none"
+                  >Prestasi &amp; Alumni</a
+                >
+              </li>
+            </ul>
+          </div>
         </div>
       </div>
-    </div>
 
-    <div class="border-top border-light-subtle">
-      <div class="container py-3">
-        <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 text-secondary small text-center text-sm-start">
-          <span>&copy; 2026 SINERGI &mdash; Sanggar Konversi Energi</span>
-          <span>Semua hak dilindungi</span>
+      <div class="border-top border-light-subtle">
+        <div class="container py-3">
+          <div
+            class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 text-secondary small text-center text-sm-start"
+          >
+            <span>&copy; 2026 SINERGI &mdash; Sanggar Konversi Energi</span>
+            <span>Semua hak dilindungi</span>
+          </div>
         </div>
       </div>
-    </div>
-  </footer>
+    </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
-  <script>
-    const mainNavbar = document.getElementById("mainNavbar");
-    if (mainNavbar) {
-      window.addEventListener(
-        "scroll",
-        () => {
-          mainNavbar.classList.toggle("shadow-sm", window.scrollY > 10);
-        },
-        { passive: true }
-      );
-    }
-  </script>
-</body>
-
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      const mainNavbar = document.getElementById("mainNavbar");
+      if (mainNavbar) {
+        window.addEventListener(
+          "scroll",
+          () => {
+            mainNavbar.classList.toggle("shadow-sm", window.scrollY > 10);
+          },
+          { passive: true },
+        );
+      }
+    </script>
+  </body>
 </html>
