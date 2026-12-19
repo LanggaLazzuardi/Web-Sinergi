@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Detail Berita - Sinergi Sanggar Konversi Energi</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  />
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Inter", sans-serif;
+      text-align: justify;
+      text-justify: inter-word;
+    }
+
+    .navbar .nav-link.active {
+      font-weight: 600 !important;
+      color: #0d6efd !important;
+      background-color: #e7f1ff !important;
+    }
+
+    .navbar,
+    .navbar *,
+    .btn,
+    .badge,
+    .alert,
+    .modal-header,
+    .modal-footer,
+    .input-group,
+    .form-label,
+    .form-control,
+    .form-select,
+    .card-header,
+    .pagination,
+    .breadcrumb,
+    .nav,
+    .dropdown-menu,
+    table,
+    th,
+    td,
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    .text-center,
+    .text-start,
+    .text-end {
+      text-align: inherit;
+    }
+
+    .text-center {
+      text-align: center !important;
+    }
+
+    .text-start {
+      text-align: left !important;
+    }
+
+    .text-end {
+      text-align: right !important;
+    }
+
+    .navbar,
+    .btn,
+    .badge,
+    .modal-header,
+    .modal-footer,
+    .input-group-text,
+    .form-label,
+    th {
+      text-align: left;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav id="mainNavbar" class="navbar navbar-expand-lg sticky-top bg-white py-2 py-lg-3 border-bottom border-light-subtle">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center gap-2 py-0" style="font-size: 0.95rem"
+        href="index.html#beranda">
+        <img src="img/images.png" alt="Logo Sinergi" height="40"
+          class="rounded object-fit-cover flex-shrink-0" />
+      </a>
+
+      <button class="navbar-toggler border-0 shadow-none p-1" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+        aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon" style="width: 1.25rem; height: 1.25rem"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNavDropdown">
+        <ul class="navbar-nav ms-auto gap-1 gap-lg-2 mt-2 mt-lg-0">
+          <li class="nav-item">
+            <a id="nav-beranda" class="nav-link rounded px-2 px-lg-3 py-1 py-lg-2"
+              style="font-size: 12.5px; font-weight: 500" href="index.html#beranda">
+              Beranda
+            </a>
+          </li>
+          <li class="nav-item">
+            <a id="nav-tentang" class="nav-link rounded px-2 px-lg-3 py-1 py-lg-2"
+              style="font-size: 12.5px; font-weight: 500" href="index.html#tentang">
+              Tentang
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link rounded px-2 px-lg-3 py-1 py-lg-2"
+              style="font-size: 12.5px; font-weight: 500" href="inovasi.html">
+              Produk
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active rounded px-2 px-lg-3 py-1 py-lg-2"
+              style="font-size: 12.5px; font-weight: 500" href="berita.html">
+              Berita
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link rounded px-2 px-lg-3 py-1 py-lg-2"
+              style="font-size: 12.5px; font-weight: 500" href="pelatihan.html">
+              Pelatihan
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link rounded px-2 px-lg-3 py-1 py-lg-2"
+              style="font-size: 12.5px; font-weight: 500" href="prestasiAlumni.html">
+              Prestasi &amp; Alumni
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <article class="py-4 py-md-5">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-12 col-lg-8 min-w-0">
+            <div class="mb-3">
+              <a href="berita.html"
+                class="link-secondary text-decoration-none small d-inline-flex align-items-center gap-1">
+                <i class="bi bi-arrow-left"></i>
+                <span>Kembali ke Berita</span>
+              </a>
+            </div>
+
+            <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+              <span id="detailBadge" class="badge bg-success-subtle text-success fw-semibold text-uppercase rounded-1 px-2 py-1">
+                PRESTASI
+              </span>
+              <span id="detailTanggal" class="text-secondary small">12 Desember 2026</span>
+              <span id="detailPenulis" class="text-secondary small text-break">&bull; Tim Redaksi SINERGI</span>
+            </div>
+
+            <h1 id="detailJudul" class="fw-bold fs-4 fs-md-3 text-dark mb-3" style="line-height: 1.3;">
+              Dari Gagasan Menjadi Karya: Semangat Inovasi di Sanggar Konversi Energi
+            </h1>
+
+            <div class="ratio ratio-16x9 rounded-2 overflow-hidden border border-light-subtle mb-4 bg-body-secondary bg-opacity-50">
+              <img id="detailGambar" src="" alt="" class="w-100 h-100 object-fit-cover d-none">
+              <div id="detailPlaceholder" class="d-flex flex-column align-items-center justify-content-center text-secondary p-3">
+                <i class="bi bi-image fs-4 mb-1"></i>
+                <span class="small">Gambar placeholder</span>
+              </div>
+            </div>
+
+            <div id="detailParagraf" class="mb-4"></div>
+
+            <hr class="border-light-subtle my-4">
+
+            <div>
+              <h2 class="fw-bold fs-5 text-dark mb-3">Berita Lainnya</h2>
+              <div id="beritaTerkaitGrid" class="row g-3 g-md-4"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-white border-top border-light-subtle">
+    <div class="container py-4 mt-4">
+      <div class="row gy-4 gx-lg-5 justify-content-between">
+        <div class="col-12 col-md-6 col-lg-3">
+          <a class="d-inline-flex align-items-center gap-2 text-decoration-none text-dark mb-2"
+            href="index.html#beranda">
+            <img src="img/images.png" alt="Logo SINERGI" height="48"
+              class="rounded-2 object-fit-contain flex-shrink-0">
+          </a>
+          <p class="text-secondary small mb-0" style="line-height: 1.65; text-align: justify;">
+            Sanggar pembelajaran konversi energi, gaya, dan inovasi untuk pelajar.
+          </p>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <h2 class="fw-bold text-uppercase text-dark small mb-2">Kontak Resmi</h2>
+          <ul class="list-unstyled text-secondary small d-flex flex-column gap-1 mb-0">
+            <li>
+              <a href="https://maps.app.goo.gl/2F1YrMu4Jac2hsUk9?g_st=aw" target="_blank"
+                rel="noopener noreferrer" class="link-secondary text-decoration-none">
+                Jl. Bend Jago No.53, Kemayoran, Jakarta
+              </a>
+            </li>
+            <li>
+              <a href="https://wa.me/6281807523841" target="_blank" rel="noopener noreferrer"
+                class="link-secondary text-decoration-none">
+                +62-818-0752-3841
+              </a>
+            </li>
+            <li>
+              <a href="mailto:sinergikonversienergi@gmail.com" class="link-secondary text-decoration-none">
+                sinergikonversienergi@gmail.com
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <h2 class="fw-bold text-uppercase text-dark small mb-2">Sosial Media</h2>
+          <ul class="list-unstyled text-secondary small d-flex flex-column gap-1 mb-0">
+            <li>
+              <a href="#" target="_blank" rel="noopener noreferrer"
+                class="link-secondary text-decoration-none d-inline-flex align-items-center gap-1">
+                <i class="bi bi-instagram"></i>
+                <span>Instagram</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://wa.me/6281807523841" target="_blank" rel="noopener noreferrer"
+                class="link-secondary text-decoration-none d-inline-flex align-items-center gap-1">
+                <i class="bi bi-whatsapp"></i>
+                <span>WhatsApp</span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:sinergikonversienergi@gmail.com"
+                class="link-secondary text-decoration-none d-inline-flex align-items-center gap-1">
+                <i class="bi bi-envelope"></i>
+                <span>Email</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <h2 class="fw-bold text-uppercase text-dark small mb-2">Halaman</h2>
+          <ul class="list-unstyled small d-flex flex-column gap-1 mb-0">
+            <li><a href="index.html#beranda" class="link-secondary text-decoration-none">Beranda</a></li>
+            <li><a href="inovasi.html" class="link-secondary text-decoration-none">Produk</a></li>
+            <li><a href="pelatihan.html" class="link-secondary text-decoration-none">Pelatihan</a></li>
+            <li><a href="prestasiAlumni.html" class="link-secondary text-decoration-none">Prestasi &amp; Alumni</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="border-top border-light-subtle">
+      <div class="container py-3">
+        <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 text-secondary small text-center text-sm-start">
+          <span>&copy; 2026 SINERGI &mdash; Sanggar Konversi Energi</span>
+          <span>Semua hak dilindungi</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const mainNavbar = document.getElementById("mainNavbar");
+    if (mainNavbar) {
+      window.addEventListener(
+        "scroll",
+        () => {
+          mainNavbar.classList.toggle("shadow-sm", window.scrollY > 10);
+        },
+        { passive: true }
+      );
+    }
+
+    const beritaList = [
+      {
+        slug: "dari-gagasan-menjadi-karya-semangat-inovasi-di-sanggar-konversi-energi",
+        badge: "PRESTASI",
+        badgeClass: "bg-success-subtle text-success",
+        tanggal: "12 Desember 2026",
+        penulis: "Tim Redaksi SINERGI",
+        gambar: null,
+        judul: "Dari Gagasan Menjadi Karya: Semangat Inovasi di Sanggar Konversi Energi",
+        paragraf: [
+          "Mengenal proses belajar dan berkarya di SINERGI, tempat pelajar mengeksplorasi ilmu konversi energi, mengembangkan prototype, serta berkolaborasi menciptakan solusi teknologi tepat guna.",
+          "Selama proses pembinaan, peserta tidak hanya mempelajari teori dasar kelistrikan dan energi terbarukan, tetapi juga merakit alat secara langsung, mengujinya di lapangan, hingga mempresentasikan hasil karya di berbagai ajang kompetisi dan pameran.",
+          "Pendekatan berbasis proyek ini membantu pelajar memahami kendala teknis sejak tahap perancangan, menguji keandalan perangkat, dan menyempurnakan solusi agar dapat diterapkan secara nyata."
+        ]
+      },
+      {
+        slug: "workshop-kincir-angin-mini-digelar-di-tiga-sekolah-pesisir",
+        badge: "KEGIATAN",
+        badgeClass: "bg-primary-subtle text-primary",
+        tanggal: "5 Desember 2026",
+        penulis: "Tim Kegiatan SINERGI",
+        gambar: null,
+        judul: "Workshop kincir angin mini digelar di tiga sekolah pesisir",
+        paragraf: [
+          "Peserta belajar merakit turbin sederhana dan mengukur daya yang dihasilkan di area terbuka.",
+          "Kegiatan praktik langsung ini mengajak siswa memahami hubungan bentuk bilah, kecepatan angin, dan keluaran tegangan listrik secara terukur.",
+          "Di akhir sesi, setiap kelompok memaparkan hasil pengukuran dan evaluasi efisiensi turbin mini yang mereka rakit."
+        ]
+      },
+      {
+        slug: "sinergi-menjalin-kerja-sama-dengan-komunitas-energi-desa",
+        badge: "INOVASI ENERGI",
+        badgeClass: "bg-success-subtle text-success",
+        tanggal: "28 November 2026",
+        penulis: "Tim Kemitraan SINERGI",
+        gambar: null,
+        judul: "SINERGI menjalin kerja sama dengan komunitas energi desa",
+        paragraf: [
+          "Kerja sama ini membuka program pendampingan bagi pelajar untuk membangun biogas skala rumah tangga.",
+          "Melalui kolaborasi ini, peserta dapat melihat langsung penerapan teknologi bioenergi di masyarakat sekaligus merancang solusi yang relevan dengan kebutuhan warga."
+        ]
+      },
+      {
+        slug: "pendaftaran-gelombang-pertama-program-januari-2027-dibuka",
+        badge: "KOLABORASI TIM",
+        badgeClass: "bg-warning-subtle text-warning-emphasis",
+        tanggal: "20 November 2026",
+        penulis: "Panitia Pelatihan SINERGI",
+        gambar: null,
+        judul: "Pendaftaran gelombang pertama program Januari 2027 dibuka",
+        paragraf: [
+          "Empat program pelatihan dibuka untuk pelajar SMP dan SMA. Kuota terbatas untuk setiap kelas agar pendampingan praktik berjalan maksimal.",
+          "Calon peserta dapat memilih kelas Dasar Konversi Energi, Robotika & Mikrokontroler, Energi Surya & Angin, maupun Desain Prototipe Inovasi melalui halaman pendaftaran pelatihan."
+        ]
+      }
+    ];
+
+    const params = new URLSearchParams(window.location.search);
+    const slug = params.get("slug");
+    const artikel = beritaList.find((item) => item.slug === slug) || beritaList[0];
+
+    document.title = `${artikel.judul} - Sinergi Sanggar Konversi Energi`;
+
+    const badgeEl = document.getElementById("detailBadge");
+    badgeEl.className = `badge ${artikel.badgeClass} fw-semibold text-uppercase rounded-1 px-2 py-1`;
+    badgeEl.textContent = artikel.badge;
+
+    document.getElementById("detailTanggal").textContent = artikel.tanggal;
+    document.getElementById("detailPenulis").innerHTML = `&bull; ${artikel.penulis}`;
+    document.getElementById("detailJudul").textContent = artikel.judul;
+
+    const imgEl = document.getElementById("detailGambar");
+    const placeholderEl = document.getElementById("detailPlaceholder");
+    if (artikel.gambar) {
+      imgEl.src = `img/${artikel.gambar}`;
+      imgEl.alt = artikel.judul;
+      imgEl.classList.remove("d-none");
+      placeholderEl.classList.add("d-none");
+    }
+
+    const paragrafContainer = document.getElementById("detailParagraf");
+    paragrafContainer.innerHTML = artikel.paragraf
+      .map(
+        (teks) =>
+          `<p class="text-secondary small mb-3" style="line-height: 1.75; text-align: justify;">${teks}</p>`
+      )
+      .join("");
+
+    const terkaitList = beritaList.filter((item) => item.slug !== artikel.slug).slice(0, 3);
+    const terkaitGrid = document.getElementById("beritaTerkaitGrid");
+    terkaitGrid.innerHTML = terkaitList
+      .map(
+        (terkait) => `
+          <div class="col-12 col-sm-6 col-md-4">
+            <div class="card h-100 rounded-2 border border-light-subtle shadow-none">
+              <div class="card-body p-3 d-flex flex-column min-w-0">
+                <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+                  <span class="badge ${terkait.badgeClass} fw-semibold text-uppercase rounded-1 px-2 py-1">
+                    ${terkait.badge}
+                  </span>
+                  <span class="text-secondary small">${terkait.tanggal}</span>
+                </div>
+                <h3 class="fw-bold fs-6 text-dark mb-2" style="line-height: 1.4;">
+                  ${terkait.judul}
+                </h3>
+                <div class="mt-auto pt-2">
+                  <a href="berita-detail.html?slug=${terkait.slug}"
+                    class="link-primary text-decoration-none small fw-medium d-inline-flex align-items-center gap-1">
+                    <span>Baca selengkapnya</span>
+                    <i class="bi bi-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        `
+      )
+      .join("");
+  </script>
+</body>
+
+</html>
